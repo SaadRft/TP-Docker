@@ -97,6 +97,3 @@ MySQL n'a aucun port publié. WordPress et phpMyAdmin attendent qu'il soit `heal
 ### Avertissement : `volume already exists but was not created by Docker Compose`
 - **Cause** : les volumes avaient été créés à la main au niveau 1.
 - **Effet** : aucun, Compose les réutilise. On peut le supprimer avec `external: true`, mais les volumes devraient alors exister avant le lancement.
-
-## Résultat final
-![WordPress fonctionnel](captures/final.png)
